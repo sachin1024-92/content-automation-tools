@@ -2,7 +2,7 @@
 
 *Last updated: 17 November 2026*
 
-This policy covers the Android app **Seeti – Cooker Whistle Counter** (`io.github.sachin102492.seeti`), made by Sachin (contact: princendlesster@gmail.com).
+This policy covers the Android app **Seeti – Cooker Whistle Counter** (`io.github.sachin102492.seeti`), made by Sachin (contact: [GitHub Issues](https://github.com/sachin1024-92/content-automation-tools/issues)).
 
 ## What the app does with your data
 - **Microphone (only while you are counting).** Seeti analyses sound on your phone, 64 milliseconds at a time, to recognise a pressure-cooker whistle. Audio is never recorded, stored, or sent anywhere. Listening starts only when you tap *Start counting* and stops when you tap *Stop* or the count is reached.
@@ -25,4 +25,4 @@ Microphone, notifications, keeping the phone awake while counting, vibration.
 The app is not directed at children under 13.
 
 ## Changes and contact
-If this policy changes, the new version will be posted at this address with a new date. Questions or deletion requests: princendlesster@gmail.com. Because your data stays on your phone, uninstalling the app or clearing its storage deletes it.
+If this policy changes, the new version will be posted at this address with a new date. Questions or deletion requests: open an issue at [GitHub Issues](https://github.com/sachin1024-92/content-automation-tools/issues). Because your data stays on your phone, uninstalling the app or clearing its storage deletes it.
