@@ -2,7 +2,7 @@
 
 *Last updated: 17 November 2026*
 
-This policy covers the Android app **SafeShare ID** (`io.github.sachin102492.safeshare`), made by Sachin (contact: princendlesster@gmail.com).
+This policy covers the Android app **SafeShare ID** (`io.github.sachin102492.safeshare`), made by Sachin (contact: [GitHub Issues](https://github.com/sachin1024-92/content-automation-tools/issues)).
 
 ## What the app does with your data
 - **Photos you choose or share into the app** are processed entirely on your phone, using Google's on-device ML Kit text and QR readers (provided through Google Play services). The images are not uploaded to us or to Google for processing.
@@ -26,4 +26,4 @@ None. Photos are chosen through Android's photo picker, which needs no storage p
 The app is not directed at children under 13.
 
 ## Changes and contact
-If this policy changes, the new version will be posted at this address with a new date. Questions or deletion requests: princendlesster@gmail.com. Because your data stays on your phone, uninstalling the app or clearing its storage deletes it.
+If this policy changes, the new version will be posted at this address with a new date. Questions or deletion requests: open an issue at [GitHub Issues](https://github.com/sachin1024-92/content-automation-tools/issues). Because your data stays on your phone, uninstalling the app or clearing its storage deletes it.

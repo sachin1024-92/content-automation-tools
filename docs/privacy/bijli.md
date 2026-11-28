@@ -2,7 +2,7 @@
 
 *Last updated: 17 November 2026*
 
-This policy covers the Android app **Bijli Guard – Electricity Bill Predictor** (`io.github.sachin102492.bijli`), made by Sachin (contact: princendlesster@gmail.com).
+This policy covers the Android app **Bijli Guard – Electricity Bill Predictor** (`io.github.sachin102492.bijli`), made by Sachin (contact: [GitHub Issues](https://github.com/sachin1024-92/content-automation-tools/issues)).
 
 ## What the app does with your data
 - **Meter readings, tariff rates and tenant details** (names, phone numbers, sub-meter readings) that you type in are stored on your phone only. They are never uploaded.
@@ -25,4 +25,4 @@ None beyond internet access for ads.
 The app is not directed at children under 13.
 
 ## Changes and contact
-If this policy changes, the new version will be posted at this address with a new date. Questions or deletion requests: princendlesster@gmail.com. Because your data stays on your phone, uninstalling the app or clearing its storage deletes it.
+If this policy changes, the new version will be posted at this address with a new date. Questions or deletion requests: open an issue at [GitHub Issues](https://github.com/sachin1024-92/content-automation-tools/issues). Because your data stays on your phone, uninstalling the app or clearing its storage deletes it.
