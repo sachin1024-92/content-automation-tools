@@ -12,6 +12,7 @@ Four small Android apps for everyday life in India, each supported by one AdMob 
 | **Bijli Guard** | Predicts the electricity bill from meter readings, warns before 150 units (MP subsidy), tenant sub-meter bills | `io.github.sachin102492.bijli` |
 | **SafeShare ID** | Masks the ID number and QR code on an ID photo and stamps who the copy is for | `io.github.sachin102492.safeshare` |
 | **Ghar Clock** | Learns how long the LPG cylinder lasts; reminders for RO, AC, inverter and other home servicing | `io.github.sachin102492.gharclock` |
+| **Dono Cam** (first version, not yet tried on a phone) | Records once and saves two videos: the take as shot, plus its centre cut to the other shape (16:9 from an upright take, 9:16 from a sideways one). No ads, no internet permission | `io.github.sachin102492.donocam` |
 
 ## How it's built
 - Kotlin + Jetpack Compose, minSdk 26, targetSdk 36. One Gradle project; `core/` holds the shared
