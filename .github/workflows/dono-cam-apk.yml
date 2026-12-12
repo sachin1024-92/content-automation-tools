@@ -1,0 +1,47 @@
+name: Dono Cam test APK
+
+# One-off helper that lives on this branch only. It copies the debug APK that the
+# "Utility apps" run built and tested for pull request #5 onto this branch, so the
+# APK can be downloaded straight to a phone. Nothing is rebuilt here.
+on:
+  push:
+    branches: [claude/dono-cam-apk]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  copy:
+    name: Copy the tested APK onto this branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: utility-apps
+          path: dist
+          run-id: "48956054960"
+          github-token: ${{ github.token }}
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: utility-apps-screenshots
+          path: shots
+          run-id: "48956054960"
+          github-token: ${{ github.token }}
+
+      - name: Commit the APK
+        run: |
+          set -euo pipefail
+          cp dist/donocam-debug.apk donocam-debug.apk
+          cp shots/donocam-1-open.png first-open-on-emulator.png
+          sha256sum donocam-debug.apk | tee donocam-debug.apk.sha256
+          ls -la donocam-debug.apk first-open-on-emulator.png
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add donocam-debug.apk donocam-debug.apk.sha256 first-open-on-emulator.png
+          git commit -m "Add the Dono Cam debug APK built by run 48956054960"
+          git push origin HEAD:claude/dono-cam-apk
