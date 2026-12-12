@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "UtilityApps"
-include(":core", ":seeti", ":bijli", ":safeshare", ":gharclock")
+include(":core", ":seeti", ":bijli", ":safeshare", ":gharclock", ":donocam")

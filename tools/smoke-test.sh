@@ -175,10 +175,22 @@ if install gharclock-debug.apk "Ghar Clock"; then
   check "$P" "Ghar Clock"
 fi
 
+# ---- Dono Cam -----------------------------------------------------------------------------
+# The emulator runs without a back camera, so this checks that the app opens, says so on screen
+# and keeps running. Recording itself needs a real phone.
+P=io.github.sachin102492.donocam.debug
+A=io.github.sachin102492.donocam.MainActivity
+if install donocam-debug.apk "Dono Cam"; then
+  launch "$P" "$A" "Dono Cam"
+  shot donocam-1-open 8
+  check "$P" "Dono Cam"
+  adb shell am force-stop "$P"
+fi
+
 echo
 ls -la "$OUT"
 if [ "$FAIL" -ne 0 ]; then
   echo "::error::At least one app crashed or failed to start. See the logs above."
   exit 1
 fi
-echo "All four apps opened and ran without crashing."
+echo "Every app opened and ran without crashing."
